@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Quran Summary
 
-# Run and deploy your AI Studio app
+Volume-wise Malayalam digital edition of *Quran Samkshiptha Avalokanam* by Er. A. K. Muhammadali.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/729c629a-a312-4ec4-8ead-f4b4e08f9f82
+- Browse by volume and surah
+- Content managed in Sanity
+- Readers can report text errors
 
-## Run Locally
+## Tech stack
 
-**Prerequisites:**  Node.js
+React, TypeScript, Vite, Express, Sanity, Tailwind CSS
 
+Live: https://quran-summary-website-backend.vercel.app
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Run
+
+```bash
+npm install
+npm run dev
+```
+
+Environment variables are listed in `.env.example`. See `SANITY_SETUP.md`.
